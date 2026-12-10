@@ -1,0 +1,211 @@
+
+# 🚗 Axon Cars Sales Analysis
+
+## 📌 1. Project Overview
+
+This project focuses on analyzing Axon Cars' sales, customers, orders, products, employees, and operational performance using **Microsoft Power BI and MySQL**.
+
+The project integrates data from a MySQL database, builds an interactive Power BI report, uses DAX for calculated measures, and applies SQL queries and views to generate business insights.
+
+## 🎯 2. Problem Statement
+
+Axon is a retailer selling classic cars and was facing challenges in managing and analyzing its sales data. The sales team lacked a centralized system to understand business performance, while management had difficulty accessing accurate and up-to-date sales reports.
+
+The objective was to develop a Business Intelligence solution using Power BI and SQL to organize sales data, monitor key performance indicators, and support data-driven decision-making.
+
+## 🎯 3. Project Objectives
+
+- Integrate data from the MySQL database into Power BI.
+- Clean and transform data to make it suitable for analysis.
+- Build interactive dashboards to monitor sales and business performance.
+- Analyze sales, profit, customers, orders, products, employees, and offices.
+- Use DAX to create calculated columns and measures.
+- Apply SQL queries and views to perform advanced business analysis.
+- Identify sales trends, profitable product lines, customer preferences, and operational insights.
+
+## 📂 4. Dataset Description
+
+- **Dataset:** Classic Models / Axon Cars
+- **Database:** `powerbi_classicmodels`
+- **Source files:** `mysqlsampledatabase.sql` and `powerbi_classicmodels.sql`
+- **Database tables:** 8
+
+| Table          | Description                                        |
+| -------------- | -------------------------------------------------- |
+| `customers`    | Stores customer information and credit limits      |
+| `products`     | Contains product details and inventory information |
+| `productlines` | Stores product line categories                     |
+| `orders`       | Contains customer order information                |
+| `orderdetails` | Stores order line items, quantities, and prices    |
+| `payments`     | Contains customer payment information              |
+| `employees`    | Stores employee and organizational details         |
+| `offices`      | Contains sales office information                  |
+
+**Key dashboard counts:** 122 customers, 326 orders, 110 products, and 7 product lines.
+
+## 🛠️ 5. Tools & Technologies
+
+- **Business Intelligence:** Microsoft Power BI
+- **Database:** MySQL
+- **Query Language:** SQL
+- **Data Transformation:** Power Query
+- **Calculations & Measures:** DAX
+- **Data Visualization:** Power BI charts, tables, cards, maps, and slicers
+- **Analysis Techniques:** KPI analysis, sales analysis, customer analysis, product performance analysis, and operational analysis
+
+## 🔄 6. Project Workflow / Methodology
+
+1. Imported the Classic Models database into MySQL.
+2. Connected the MySQL database to Power BI.
+3. Extracted and transformed data using Power Query.
+4. Built relationships between the database tables in the Power BI data model.
+5. Created calculated columns and measures using DAX.
+6. Designed interactive dashboards with charts, tables, cards, maps, and slicers.
+7. Analyzed sales, profit, customers, orders, products, employees, and offices.
+8. Wrote SQL queries to investigate business performance and customer behavior.
+9. Created SQL views for total sales revenue and profit.
+10. Reviewed the dashboards and documented the key business insights.
+
+## 📊 7. Exploratory Data Analysis (EDA) & Dashboard Analysis
+
+The project includes five interactive dashboard areas.
+
+### Sales and Profit Analysis
+
+- Total sales displayed on the dashboard: **$9.60M**
+- Profit displayed on the dashboard: **$3.83M**
+- Total orders: **326**
+- Average order value: approximately **$29.46K**
+- USA generated the highest country-level sales, followed by Spain and France.
+- Classic Cars contributed the largest share of sales at **40.13%**.
+
+### Customer Analysis
+
+- Total customers: **122**
+- Total orders: **326**
+- Average orders per customer: approximately **2.67**
+- Analyzed the top five customers by sales and orders.
+- Examined customer distribution by country and product line.
+
+### Orders Analysis
+
+- Total orders: **326**
+- Average order value: **$29.46K**
+- Total quantity ordered: approximately **106K**
+- Analyzed order status, monthly order trends, quantity ordered by country, and order distribution by day and year.
+
+### Product Performance Analysis
+
+- Product lines: **7**
+- Products: **110**
+- Total quantity ordered: approximately **106K**
+- Analyzed profitable products, product-line profit margins, inventory levels, and product sales trends.
+- The **1992 Ferrari 360 Spider Red** was identified as a consistent customer favorite.
+
+### Employees and Offices / Operational Analysis
+
+- Analyzed employee sales performance and office-wise revenue.
+- Compared sales generated by employees and offices.
+- Examined order fulfillment timelines and operational performance.
+- **Gerard** was identified in the project documentation as the employee generating the highest sales.
+
+## 🧹 8. Data Transformation & Data Modeling
+
+- **Data integration:** Imported the MySQL database tables into Power BI.
+- **Data transformation:** Used Power Query to clean and prepare data for analysis.
+- **Data modeling:** Established relationships between tables to support cross-functional analysis.
+- **Calculated columns:** Created a `DayName` column to analyze performance by day.
+- **Order fulfillment:** Created an `Order Fulfillment Time` calculation to analyze the time taken to process and ship orders.
+
+## 🧠 9. DAX Measures & Calculations
+
+The project used DAX to create calculated columns and measures, including:
+
+- **Total_Sales:** Calculates total sales revenue.
+- **Average Orders Per Customers:** Calculates the average number of orders per customer.
+- **Profit:** Calculates profit using sales and product cost.
+- **DayName:** Creates a day-name column from the order date.
+- **Order Fulfillment Time:** Calculates the time taken to fulfill orders.
+
+
+## 🔎 10. SQL Analysis & Key Findings
+
+SQL queries were used to analyze different business areas across **8 database tables**, covering **122 customers, 326 orders, 110 products, and 7 product lines**.
+
+### Customer Analysis
+
+- Total customers: **122**.
+- Calculated the average credit limit across all customers.
+- Identified customers with zero credit limits and customers without orders.
+- Analyzed the **Top 5 customers** by total sales.
+- Examined customer order values, outstanding balances, and payment analysis.
+- Analyzed customer distribution across different countries.
+
+### Employee & Office Analysis
+
+- Analyzed employee-wise sales performance and average order processing days.
+- Identified the **Top 5 employees** by total sales.
+- Examined employee reporting structures and office assignments.
+- Analyzed office-wise revenue contributions to identify the highest-revenue offices.
+- Compared average order processing days across employees.
+
+### Orders & Shipping Analysis
+
+- Total orders: **326**.
+- Average orders per customer: approximately **2.67**.
+- Total quantity ordered: approximately **106K**.
+- Analyzed average shipping days for customers.
+- Examined customer shipping status and order fulfillment.
+- Analyzed quantity ordered across different countries.
+- Investigated sales and order trends by year and month.
+
+### Product & Inventory Analysis
+
+- Total products: **110**.
+- Total product lines: **7**.
+- Total quantity ordered: approximately **106K**.
+- Identified the **Top 10 profitable products**.
+- Compared profit generated by each product line.
+- Analyzed product inventory levels and identified the **Top 5 products with the lowest stock**.
+- Examined product sales and quantity ordered over time.
+
+### Payments & Sales Analysis
+
+- Identified the **Top 5 customers** by total payments.
+- Analyzed country-wise sales revenue and identified the USA as the highest sales-generating country.
+- Identified the **Top 10 products** by revenue.
+- Examined sales performance by year and month.
+- Created SQL views to calculate overall sales revenue and profit.
+
+### SQL Views
+
+- **TotalSalesView:** Total sales revenue – **$9,604,190.61**.
+- **ProfitView:** Total profit – **$3,825,880.25**.
+
+
+## 📈 11. Key Business Insights
+
+- **Sales Growth:** Axon showed consistent sales growth over the years.
+- **Profit Stability:** The company maintained a consistent profit.
+- **Sales Seasonality:** Sales increased significantly from mid-October to November.
+- **Average Order Value:** The average order value generally increased.
+- **Shipping Efficiency:** Shipping days reduced, indicating an improvement in shipping performance.
+- **Customer Favorite Product:** The `1992 Ferrari 360 Spider Red` consistently stood out as a customer favorite.
+- **Profitable Product Line:** Classic Cars generated the highest overall profit, while Motorcycles had the highest profit margin.
+- **Underperforming Product Line:** The Trains product line performed poorly in the analysis.
+- **Top Sales Country:** USA generated the highest sales.
+- **Top Sales Employee:** Gerard was identified as the employee generating the highest sales.
+
+## 📝 12. Conclusion
+
+The project transformed Axon Cars' MySQL sales data into interactive Power BI dashboards and actionable business insights.
+
+By combining Power Query, data modeling, DAX calculations, and SQL analysis, the project examined sales trends, profitability, customer behavior, product performance, employee contributions, and operational efficiency. The findings can help management make informed decisions about sales growth, inventory planning, customer engagement, and business performance.
+
+## 📁 13. Project Files
+
+- `Project_Axon Cars Analysis.pbix` – interactive Power BI report containing sales, profit, customer, orders, product performance, and employee/office dashboards.
+- `Axon Cars Analysis Documentation.pdf` – project documentation covering the problem statement, database description, workflow, dashboard analysis, and business insights.
+- `powerbi_classicmodels_MySQL_Queries.sql` – SQL queries for customer, employee, office, orders, products, payments, sales analysis, and SQL views.
+- `Dataset/mysqlsampledatabase.sql` – original MySQL Classic Models sample database script.
+- `Dataset/powerbi_classicmodels.sql` – MySQL database script for the `powerbi_classicmodels` database.
