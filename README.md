@@ -1,4 +1,4 @@
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/4bfe937f-3f3f-4237-8bf4-87dcecbe0dfe" /># 📊 Data Science Projects
+# 📊 Data Science Projects
 
 Welcome to my Data Science Projects Portfolio!
 
