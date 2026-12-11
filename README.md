@@ -32,7 +32,7 @@ I enjoy analyzing data, identifying issues, finding solutions, performing statis
 
 ## 📁 Repository Structure
 
-This repository has a separate folder for each project, containing the associated notebooks, datasets, source code, and a dedicated README file with details specific to that project.
+This repository has a separate folder for each project, containing the associated notebooks, datasets, source code and a dedicated README file with details specific to that project.
 
 ## 📩 Contact Details
 
