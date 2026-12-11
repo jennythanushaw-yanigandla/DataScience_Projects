@@ -1,4 +1,4 @@
-# 📊 Data Science Projects
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/4bfe937f-3f3f-4237-8bf4-87dcecbe0dfe" /># 📊 Data Science Projects
 
 Welcome to my Data Science Projects Portfolio!
 
@@ -24,11 +24,11 @@ I enjoy analyzing data, identifying issues, finding solutions, performing statis
 
 | Project Title | Domain | Tools & Technologies |
 |---|---|---|
-| Credit Card Approval Predictive Analysis | Financial Analytics, Data Science, and Machine Learning | Python, Scikit-learn, Pandas, SQL |
-| Predictive Analysis for Diagnosis of COVID-19 | Healthcare Analytics, Data Science, and Machine Learning | Python, Scikit-learn, Pandas |
-| Axon Cars Sales Analysis | Sales Analytics, Data Analytics, and Business Intelligence | MySQL, Power BI |
+| Credit Card Approval Predictive Analysis | Financial Analytics, Data Science, and Machine Learning | Python, Machine Learning, SQL |
+| COVID-19 Diagnosis Prediction Based on Symptoms | Healthcare Analytics, Data Science, and Machine Learning | Python, Machine Learning, SQL |
+| Axon Cars Sales Analysis | Sales Analytics, Data Analytics, and Business Intelligence | Power BI, SQL |
 | California Housing Analysis | Real Estate Analytics and Data Analytics | Python, Pandas, Matplotlib |
-| Hiring Analysis | HR Analytics and Data Analytics | Excel, Statistics, PowerPoint |
+| Hiring Analysis | HR Analytics and Data Analytics | Advanced Excel |
 
 ## 📁 Repository Structure
 
