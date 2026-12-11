@@ -3,7 +3,7 @@
 
 ## 📌 1. Project Overview
 
-This project analyses patient symptoms and related information to predict COVID-19 test outcomes using machine learning classification models. It includes data cleaning, exploratory data analysis (EDA), feature selection, model training, evaluation, and SQL-based analysis.
+This project analyses patient symptoms and related information to predict COVID-19 test outcomes using machine learning classification models. It includes data cleaning, exploratory data analysis (EDA), feature selection, model training, evaluation, and SQL based analysis.
 
 The objective is to identify patterns in symptoms and patient information that help distinguish positive and negative COVID-19 test results in the dataset.
 
